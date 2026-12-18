@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vila-nova",
+    "nome": "Vila Nova FC",
+    "bairro": "Vila Nova",
+    "categoria": "adulto",
+    "fundacao": 1987,
+    "campo": "Campo do Vila Nova",
+    "escudo": "img/escudo-vila-nova.svg",
+    "descricao": "Time mais antigo da liga, conhecido pela base forte."
+  },
+  {
+    "id": "uniao",
+    "nome": "União do Bairro",
+    "bairro": "Centro",
+    "categoria": "adulto",
+    "fundacao": 1995,
+    "campo": "Campo da União",
+    "escudo": "img/escudo-uniao.svg",
+    "descricao": "Nasceu de uma pelada entre vizinhos e nunca mais parou."
+  },
+  {
+    "id": "jardim",
+    "nome": "Jardim Esporte Clube",
+    "bairro": "Jardim América",
+    "categoria": "feminino",
+    "fundacao": 2012,
+    "campo": "Campo do Jardim",
+    "escudo": "img/escudo-jardim.svg",
+    "descricao": "Primeiro time feminino da região, bicampeão da várzea."
+  },
+  {
+    "id": "ponte",
+    "nome": "Atlético da Ponte",
+    "bairro": "Ponte Alta",
+    "categoria": "veterano",
+    "fundacao": 1979,
+    "campo": "Campo da Ponte",
+    "escudo": "img/escudo-ponte.svg",
+    "descricao": "Elenco de veteranos que joga junto há mais de 20 anos."
+  },
+  {
+    "id": "real",
+    "nome": "Real Várzea",
+    "bairro": "Beira-Rio",
+    "categoria": "adulto",
+    "fundacao": 2004,
+    "campo": "Campo da Várzea",
+    "escudo": "img/escudo-real.svg",
+    "descricao": "Atual campeão, famoso pelo toque de bola."
+  },
+  {
+    "id": "santa-rita",
+    "nome": "Santa Rita FC",
+    "bairro": "Santa Rita",
+    "categoria": "feminino",
+    "fundacao": 2016,
+    "campo": "Campo Santa Rita",
+    "escudo": "img/escudo-santa-rita.svg",
+    "descricao": "Time jovem que revelou atletas para clubes da capital."
+  }
+]

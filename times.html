@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Times da região: escudos e categorias | Várzea Viva</title>
+<meta name="description" content="Conheça os times do futebol amador da região: escudos, campos, bairros e categorias adulto, veterano e feminino do campeonato de várzea.">
+<link rel="canonical" href="https://SEU-USUARIO.github.io/varzea-viva/times.html">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#10301a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Várzea Viva">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Times da região: escudos e categorias | Várzea Viva">
+<meta property="og:description" content="Conheça os times do futebol amador da região: escudos, campos, bairros e categorias adulto, veterano e feminino do campeonato de várzea.">
+<meta property="og:url" content="https://SEU-USUARIO.github.io/varzea-viva/times.html">
+<meta property="og:image" content="https://SEU-USUARIO.github.io/varzea-viva/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Campo de futebol amador com o nome Várzea Viva">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html">Várzea Viva</a>
+<div class="acoes">
+<button class="tema-btn" type="button" aria-pressed="false">Modo escuro</button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</div>
+<nav aria-label="Principal"><ul id="menu">
+<li><a href="index.html">Início</a></li>
+<li><a href="calendario.html">Calendário</a></li>
+<li><a href="times.html" aria-current="page">Times</a></li>
+<li><a href="inscricao.html">Inscrição</a></li>
+</ul></nav>
+</div></header>
+<main id="conteudo">
+<div class="wrap">
+<section aria-labelledby="titulo"><h1 id="titulo">Times da região</h1>
+<p>Filtre por categoria e abra um time para ver o escudo, o campo e a história.</p>
+<div class="filtros" role="group" aria-label="Filtrar por categoria">
+<button type="button" class="filtro-btn ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+<button type="button" class="filtro-btn" data-filtro="adulto" aria-pressed="false">Adulto</button>
+<button type="button" class="filtro-btn" data-filtro="veterano" aria-pressed="false">Veterano</button>
+<button type="button" class="filtro-btn" data-filtro="feminino" aria-pressed="false">Feminino</button>
+</div>
+<p id="status-times" role="status">Carregando times…</p>
+<div id="lista-times" class="grid"></div>
+</section></div>
+<dialog id="detalhe" aria-labelledby="detalhe-nome">
+<img id="detalhe-img" src="img/escudo-vila-nova.svg" width="160" height="192" alt="">
+<h2 id="detalhe-nome">Time</h2>
+<dl>
+<dt>Bairro</dt><dd id="detalhe-bairro"></dd>
+<dt>Categoria</dt><dd id="detalhe-categoria"></dd>
+<dt>Fundação</dt><dd id="detalhe-fundacao"></dd>
+<dt>Campo</dt><dd id="detalhe-campo"></dd>
+</dl>
+<p id="detalhe-descricao"></p>
+<button type="button" class="btn" id="fechar">Fechar</button>
+</dialog>
+</main>
+<footer><div class="wrap"><p>© <span id="ano">2026</span> Várzea Viva. Site comunitário sobre futebol amador. Dados de jogos e times são exemplos.</p></div></footer>
+<script src="js/script.js" defer></script>
+</body></html>
